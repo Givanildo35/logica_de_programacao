@@ -1,4 +1,6 @@
-// escreva um programa que usa loop while para imprimprimir todos os numeros impares entre 1 e 20
+/*     escreva um programa que usa loop while para imprimprimir 
+todos os numeros impares entre 1 e 20 */
+
 let n = 0;
 while (n<=20){
      n++; 
